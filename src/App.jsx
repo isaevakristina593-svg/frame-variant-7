@@ -11,6 +11,8 @@ function getCurrentPage() {
 export default function App() {
   const [currentPage, setCurrentPage] = useState(getCurrentPage);
 
+  console.log("Рендер компонента App");
+
   // При изменении адреса в меню или кнопками браузера показываем новую страницу.
   useEffect(() => {
     const handleNavigation = () => {
@@ -31,3 +33,5 @@ export default function App() {
     </div>
   );
 }
+
+
